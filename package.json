@@ -1,0 +1,30 @@
+{
+  "name": "paykub-webhook-examples",
+  "version": "1.0.0",
+  "description": "Official non-custodial crypto payment checkout & HMAC-SHA256 webhook (IPN) verification examples for Paykub (Node.js, Python FastAPI, PHP WooCommerce).",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://paykub.org/docs/webhooks-hmac-sha256",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jobjab-dev/paykub-webhook-examples.git"
+  },
+  "keywords": [
+    "paykub",
+    "crypto-payments",
+    "hmac-sha256",
+    "webhook",
+    "solana-pay",
+    "bitkub-chain",
+    "usdt",
+    "usdc",
+    "non-custodial"
+  ],
+  "scripts": {
+    "test": "node node-webhook-verify/verify.mjs --self-test",
+    "start:webhook": "node node-webhook-verify/verify.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
